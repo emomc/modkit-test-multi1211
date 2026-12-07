@@ -1,0 +1,18 @@
+{
+  "generator": "EMC ModKit",
+  "generator_version": "1.0.0",
+  "created_at": "2026-11-23 01:15:41",
+  "minecraft": "1.21.1",
+  "loaders": [
+    "fabric",
+    "neoforge"
+  ],
+  "java": 21,
+  "gradle": "8.12.1",
+  "fabric": "0.20.1",
+  "forge": null,
+  "neoforge": "21.1.267",
+  "mod_id": "emcmulti",
+  "mod_name": "EMC Test Multi",
+  "package": "com.emc.emcmulti"
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "emcmulti",
+  "version": "1.0.0",
+  "name": "EMC Test Multi (Fabric)",
+  "description": "Fabric+NeoForge 1.21.1 acceptance test",
+  "authors": ["EMC Team"],
+  "license": "MIT",
+  "icon": "assets/emcmulti/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.emc.emcmulti.fabric.EMCTestMultiModFabric"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

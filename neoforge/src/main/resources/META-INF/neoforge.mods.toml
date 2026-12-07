@@ -1,0 +1,25 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "emcmulti"
+version = "1.0.0"
+displayName = "EMC Test Multi (NeoForge)"
+authors = "EMC Team"
+description = '''Fabric+NeoForge 1.21.1 acceptance test'''
+logoFile = "assets/emcmulti/icon.png"
+
+[[dependencies.emcmulti]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.emcmulti]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"

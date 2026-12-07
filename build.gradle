@@ -1,0 +1,15 @@
+// 多加载器工程：共用代码在 common，各加载器模块独立打包。
+allprojects {
+    version = project.findProperty('mod_version') ?: '1.0.0'
+    group = project.findProperty('maven_group') ?: 'com.emc.emcmulti'
+}
+
+tasks.register('build') {
+    group = 'build'
+    description = '构建所有加载器模块'
+    dependsOn ':fabric:build'
+    dependsOn ':neoforge:build'
+    doLast {
+        logger.lifecycle('EMC ModKit: 所有加载器模块构建完成')
+    }
+}
